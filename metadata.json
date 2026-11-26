@@ -1,0 +1,6 @@
+{
+  "name": "Líder Games Brasil",
+  "description": "Loja especializada em consoles PlayStation 5, Xbox Series X/S, controles Pro, acessórios e compra de games usados com atendimento presencial e online por chamada de vídeo.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
